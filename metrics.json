@@ -1,0 +1,148 @@
+{
+ "n_total": 5572,
+ "n_train": 4457,
+ "n_test": 1115,
+ "n_spam": 747,
+ "res": {
+  "Majority class (always ham)": {
+   "acc": 0.8664,
+   "prec": 0.0,
+   "rec": 0.0,
+   "f1": 0.0,
+   "tn": 966,
+   "fp": 0,
+   "fn": 149,
+   "tp": 0
+  },
+  "Keyword + link rules (baseline)": {
+   "acc": 0.9605,
+   "prec": 0.8144,
+   "rec": 0.9128,
+   "f1": 0.8608,
+   "tn": 935,
+   "fp": 31,
+   "fn": 13,
+   "tp": 136
+  },
+  "TF-IDF + Logistic Regression (KYS)": {
+   "acc": 0.991,
+   "prec": 0.986,
+   "rec": 0.9463,
+   "f1": 0.9658,
+   "tn": 964,
+   "fp": 2,
+   "fn": 8,
+   "tp": 141
+  }
+ },
+ "ch": [
+  {
+   "t": "Congratulations! You have won a $1000 gift card. Click http://bit.ly/claim-now to claim your prize.",
+   "y": 1,
+   "p": 0.995,
+   "lr": 1,
+   "kw": 1
+  },
+  {
+   "t": "Your account has been suspended. Verify your identity at http://secure-bank-login.xyz within 24 hours.",
+   "y": 1,
+   "p": 0.878,
+   "lr": 1,
+   "kw": 1
+  },
+  {
+   "t": "Your parcel is held at customs. Pay a 15 baht fee at http://dhl-redelivery.top to release it.",
+   "y": 1,
+   "p": 0.481,
+   "lr": 0,
+   "kw": 1
+  },
+  {
+   "t": "Earn 5000 per day working from home! Message me on LINE to start now.",
+   "y": 1,
+   "p": 0.605,
+   "lr": 1,
+   "kw": 0
+  },
+  {
+   "t": "Dear customer, you are owed a tax refund of 312.40. Submit your details at hmrc-refund.co",
+   "y": 1,
+   "p": 0.185,
+   "lr": 0,
+   "kw": 0
+  },
+  {
+   "t": "Your Netflix payment failed. Update your billing details at netflix-billing-update.com",
+   "y": 1,
+   "p": 0.124,
+   "lr": 0,
+   "kw": 0
+  },
+  {
+   "t": "Hi Mum, I lost my phone, this is my new number. Can you transfer some money to this account for me please?",
+   "y": 1,
+   "p": 0.054,
+   "lr": 0,
+   "kw": 0
+  },
+  {
+   "t": "Hey, are we still meeting at 7 for dinner?",
+   "y": 0,
+   "p": 0.003,
+   "lr": 0,
+   "kw": 0
+  },
+  {
+   "t": "Your OTP is 482913. Do not share it with anyone.",
+   "y": 0,
+   "p": 0.937,
+   "lr": 1,
+   "kw": 1
+  },
+  {
+   "t": "Your card ending 1234 was used for 450 THB at 7-Eleven. If this was not you, call the number on your card.",
+   "y": 0,
+   "p": 0.14,
+   "lr": 0,
+   "kw": 0
+  },
+  {
+   "t": "Call me when you get this, it is urgent, grandma is in hospital",
+   "y": 0,
+   "p": 0.035,
+   "lr": 0,
+   "kw": 1
+  },
+  {
+   "t": "Reminder: your dentist appointment is tomorrow at 10am. Reply Y to confirm.",
+   "y": 0,
+   "p": 0.339,
+   "lr": 0,
+   "kw": 0
+  }
+ ],
+ "res_ch": {
+  "n": 12,
+  "lr_correct": 7,
+  "kw_correct": 6
+ },
+ "lat": 0.51,
+ "feats": 1500,
+ "parity": 1.3586480908434062e-05,
+ "call": {
+  "n_xs": 2536,
+  "n_scam": 1505,
+  "xs": {
+   "acc": 0.5572,
+   "prec": 0.608,
+   "rec": 0.7143,
+   "f1": 0.6569,
+   "tn": 338,
+   "fp": 693,
+   "fn": 430,
+   "tp": 1075
+  },
+  "n_call_rows": 2009,
+  "n_call_benign": 0
+ }
+}
